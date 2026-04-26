@@ -1,0 +1,101 @@
+[
+    {
+        "source_url": "https://www.health.harvard.edu/blog/want-to-cool-down-14-ideas-to-try-202408093065",
+        "source_type": "blog",
+        "author": "Heidi Godman",
+        "published_date": "2024-08-09",
+        "title": "Want to cool down? 14 ideas to try - Harvard Health",
+        "language": "unknown",
+        "region": "Global",
+        "topic_tags": [],
+        "content_chunks": [],
+        "trust_score": 0.69
+    },
+    {
+        "source_url": "https://www.health.harvard.edu/blog/5-timeless-habits-for-better-health-202509243106",
+        "source_type": "blog",
+        "author": "Francesca Coltrera",
+        "published_date": "2025-09-24",
+        "title": "5 timeless habits for better health - Harvard Health",
+        "language": "unknown",
+        "region": "Global",
+        "topic_tags": [],
+        "content_chunks": [],
+        "trust_score": 0.73
+    },
+    {
+        "source_url": "https://www.health.harvard.edu/blog/less-butter-more-plant-oils-longer-life-202504233096",
+        "source_type": "blog",
+        "author": "Francesca Coltrera",
+        "published_date": "2025-04-23",
+        "title": "Less butter, more plant oils, longer life? - Harvard Health",
+        "language": "unknown",
+        "region": "Global",
+        "topic_tags": [],
+        "content_chunks": [],
+        "trust_score": 0.69
+    },
+    {
+        "source_url": "https://www.youtube.com/watch?v=xyQY8a-ng6g",
+        "source_type": "youtube",
+        "author": "TED-Ed",
+        "published_date": "",
+        "title": "How the food you eat affects your brain - Mia Nacamulli",
+        "channel_url": "https://www.youtube.com/@TEDEd",
+        "language": "en",
+        "region": "Global",
+        "topic_tags": [
+            "food",
+            "eat",
+            "affects",
+            "brain",
+            "mia"
+        ],
+        "content_chunks": [
+            "How the food you eat affects your brain - Mia Nacamulli"
+        ],
+        "trust_score": 0.51
+    },
+    {
+        "source_url": "https://www.youtube.com/watch?v=lEXBxijQREo",
+        "source_type": "youtube",
+        "author": "TED-Ed",
+        "published_date": "",
+        "title": "How sugar affects the brain - Nicole Avena",
+        "channel_url": "https://www.youtube.com/@TEDEd",
+        "language": "en",
+        "region": "Global",
+        "topic_tags": [
+            "sugar",
+            "affects",
+            "brain",
+            "nicole",
+            "avena"
+        ],
+        "content_chunks": [
+            "How sugar affects the brain - Nicole Avena"
+        ],
+        "trust_score": 0.51
+    },
+    {
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/31905323/",
+        "source_type": "pubmed",
+        "author": "Lars P. S. Korpel, et al.",
+        "published_date": "2020",
+        "title": "Development and metabolic function of brown adipose tissue",
+        "journal": "The Journal of clinical investigation",
+        "language": "en",
+        "region": "Global",
+        "topic_tags": [
+            "bat",
+            "adipose",
+            "tissue",
+            "brown",
+            "specialized"
+        ],
+        "content_chunks": [
+            "Brown adipose tissue (BAT) is a specialized type of adipose tissue that is responsible for non-shivering thermogenesis. In humans, BAT is present in both newborns and adults. This article reviews the development and metabolic function of BAT."
+        ],
+        "trust_score": 0.74
+    }
+]
